@@ -2,4 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://darkmessiah0071.github.io/quietpdf/</loc></url>
 <url><loc>https://darkmessiah0071.github.io/quietpdf/privacy.html</loc></url>
+  <url>
+    <loc>https://darkmessiah0071.github.io/quietpdf/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.5</priority>
+  </url>
 </urlset>
